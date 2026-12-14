@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Imeeden Farm | Start with a strong seedling</title>
+<meta name="claude:search" content="One-page website for Imeeden Farm, a seedling nursery. Visitors browse habanero pepper, bell pepper, uziza, soursop, alligator pepper, cocoa, bitter kola, bush mango and rambutan seedlings and send WhatsApp enquiries. Clean green farm business site with drawn illustrations.">
+<meta name="description" content="Imeeden Farm grows and supplies seedlings for growers, home gardeners and agricultural projects. Request current availability and prices on WhatsApp.">
+<meta name="theme-color" content="#123b2b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f7ef;--ink:#123b2b;--muted:#3e5a4c;--card:#ffffff;--line:#c9d8c3;--green:#123b2b;--onGreen:#ffffff;--lime:#d7f04a;--onLime:#123b2b;--sun:#f4c928;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d2a1f;--ink:#f1f6ea;--muted:#b9cdbf;--card:#143a2b;--line:#2c5441;--green:#0a2017;}}
+:root[data-theme="dark"]{--bg:#0d2a1f;--ink:#f1f6ea;--muted:#b9cdbf;--card:#143a2b;--line:#2c5441;--green:#0a2017}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;font-size:18px;line-height:1.6}
+h1,h2,h3{font-family:"Bricolage Grotesque","Arial Black",sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--green);color:var(--onGreen)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap}
+.logo{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:22px;text-decoration:none}
+nav{display:flex;gap:20px;flex-wrap:wrap;font-size:16px}
+nav a{text-decoration:none;opacity:.92}nav a:hover{text-decoration:underline}
+.btn{display:inline-block;background:var(--lime);color:var(--onLime);font-weight:700;padding:14px 22px;text-decoration:none;border-radius:6px}
+.btn:hover{background:var(--sun)}
+.btn.ghost{background:transparent;color:inherit;border:2px solid currentColor}
+.hero{background:var(--green);color:var(--onGreen);padding:72px 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:end}
+.hero h1{font-size:clamp(44px,8vw,92px);font-weight:800;letter-spacing:-2px}
+.hero h1 em{color:var(--lime);font-style:normal}
+.hero p{max-width:46ch;font-size:20px;margin:24px 0}
+.acts{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:56px}
+.hero .art{align-self:end;max-width:420px;width:100%;margin:0 auto}
+section{padding:80px 0}
+h2{font-size:clamp(34px,5vw,56px);font-weight:800;letter-spacing:-1px;max-width:16ch}
+.lead{max-width:56ch;color:var(--muted);margin:16px 0 40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:24px}
+.card{background:var(--card);border:2px solid var(--line);display:flex;flex-direction:column}
+.card .pic{aspect-ratio:4/3;display:block}
+.card .txt{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:28px}
+.card p{margin:0;color:var(--muted)}
+.card a.more{margin-top:auto;font-weight:700;padding-top:8px}
+.new{display:inline-block;align-self:flex-start;background:var(--sun);color:#123b2b;font-weight:700;font-size:15px;padding:3px 10px;border-radius:4px}
+.about{background:var(--card);border-block:2px solid var(--line)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.vals{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.vals div{border-left:4px solid var(--lime);padding-left:16px;background:none}
+.vals b{display:block;font-size:19px}
+.vals span{color:var(--muted);font-size:16px}
+.order{background:var(--lime);color:var(--onLime)}
+.order h2{max-width:14ch}.order p{max-width:52ch}
+.order .btn{background:var(--green);color:var(--onGreen)}
+.bulk{background:var(--green);color:var(--onGreen);padding:28px;margin-top:8px}
+.bulk h3{font-size:26px;margin-bottom:8px}.bulk p{margin:0}
+.contact{background:var(--green);color:var(--onGreen)}
+.contact .lead{color:#cfe0d3}
+footer{background:var(--green);color:#cfe0d3;padding:24px 0;font-size:15px;border-top:1px solid #ffffff33}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media (max-width:760px){.hero .wrap,.two{grid-template-columns:1fr}.hero{padding-top:48px}section{padding:56px 0}.vals{grid-template-columns:1fr}nav{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#home">Imeeden Farm</a>
+<nav aria-label="Main"><a href="#seedlings">Our seedlings</a><a href="#about">About the farm</a><a href="#approach">Our approach</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="https://wa.me/2348069656403?text=Hello%20Imeeden%20Farm%2C%20I%27d%20like%20to%20make%20an%20enquiry.">Enquire on WhatsApp</a></div></header>
+
+<main id="home">
+<div class="hero"><div class="wrap">
+<div>
+<h1>Start with a <em>strong seedling</em></h1>
+<p>Good growing begins long before harvest. Imeeden Farm supplies seedlings for people ready to put their plans into the soil.</p>
+<div class="acts"><a class="btn" href="https://wa.me/2348069656403?text=Hello%20Imeeden%20Farm%2C%20please%20share%20your%20current%20seedling%20availability%20and%20prices.">Ask about seedlings</a><a class="btn ghost" href="#seedlings">Explore our seedlings</a></div>
+</div>
+<div class="art" aria-hidden="true"><svg viewBox="0 0 420 400" width="100%"><path d="M0 330 Q210 290 420 330 V400 H0Z" fill="#d7f04a"/><path d="M210 335 C206 270 210 200 210 120" stroke="#d7f04a" stroke-width="18" fill="none" stroke-linecap="round"/><path d="M210 210 C140 205 85 150 78 85 C150 88 210 135 210 210Z" fill="#7dbb42"/><path d="M210 170 C262 80 335 60 388 78 C372 155 300 200 210 170Z" fill="#a7d94b"/><path d="M210 210 Q150 145 102 105 M210 170 Q280 115 355 95" stroke="#123b2b" stroke-width="7" fill="none" stroke-linecap="round"/></svg></div>
+</div></div>
+
+<section id="seedlings"><div class="wrap">
+<h2>Seedlings for what you want to grow</h2>
+<p class="lead">Explore some of the seedlings available from Imeeden Farm. Availability can vary, so contact us for current stock, quantities and pricing.</p>
+<div class="grid">
+
+<article class="card"><svg class="pic" viewBox="0 0 400 300" role="img" aria-label="Habanero peppers"><rect width="400" height="300" fill="#f4c928"/><path d="M200 70 Q170 30 190 12" stroke="#123b2b" stroke-width="12" fill="none"/><path d="M200 66 C120 76 105 170 150 232 Q200 280 250 232 C295 170 280 76 200 66Z" fill="#e64b2e" stroke="#123b2b" stroke-width="9"/></svg>
+<div class="txt"><h3>Habanero pepper seedlings</h3><p>For growers looking to cultivate a familiar, flavourful hot pepper.</p><a class="more" href="https://wa.me/2348069656403?text=Hello%2C%20I%27m%20interested%20in%20habanero%20pepper%20seedlings.%20Please%20share%20availability%20and%20price.">Enquire about habanero pepper seedlings</a></div></article>
+
+<article class="card"><svg class="pic" viewBox="0 0 400 300" role="img" aria-label="Bell pepper"><rect width="400" height="300" fill="#d7f04a"/><path d="M200 72 Q195 36 215 22" stroke="#123b2b" stroke-width="12" fill="none"/><path d="M200 66 C122 66 95 125 105 195 Q115 268 200 262 Q285 268 295 195 C305 125 278 66 200 66Z" fill="#6dae45" stroke="#123b2b" stroke-width="9"/><path d="M200 76V245" stroke="#123b2b" stroke-width="7"/></svg>
+<div class="txt"><h3>Bell pepper seedlings</h3><p>A useful choice for vegetable gardens and larger growing plans.</p><a class="more" href="https://wa.me/2348069656403?text=Hello%2C%20I%27m%20interested%20in%20bell%20pepper%20seedlings.%20Please%20share%20availability%20and%20price.">Enquire about bell pepper seedlings</a></div></article>
+
+<article class="card"><svg class="pic" viewBox="0 0 400 300" role="img" aria-label="Uziza leaves"><rect width="400" height="300" fill="#d7f04a"/><path d="M200 270V95" stroke="#123b2b" stroke-width="12"/><g fill="#2f7d43" stroke="#123b2b" stroke-width="7"><ellipse cx="140" cy="140" rx="50" ry="85" transform="rotate(-35 140 140)"/><ellipse cx="260" cy="140" rx="50" ry="85" transform="rotate(35 260 140)"/><ellipse cx="200" cy="85" rx="40" ry="72"/></g></svg>
+<div class="txt"><h3>Uziza seedlings</h3><p>A valued plant for growers interested in Nigerian culinary herbs.</p><a class="more" href="https://wa.me/2348069656403?text=Hello%2C%20I%27m%20interested%20in%20uziza%20seedlings.%20Please%20share%20availability%20and%20price.">Enquire about uziza seedlings</a></div></article>
+
+<article class="card"><svg class="pic" viewBox="0 0 400 300" role="img" aria-label="Soursop fruit"><rect width="400" height="300" fill="#f4c928"/><path d="M200 88 Q198 52 218 38" stroke="#123b2b" stroke-width="12" fill="none"/><path d="M200 84 C120 84 95 160 120 225 Q200 285 280 225 C305 160 280 84 200 84Z" fill="#6a9f3d" stroke="#123b2b" stroke-width="9"/><g fill="#123b2b"><circle cx="165" cy="140" r="6"/><circle cx="235" cy="140" r="6"/><circle cx="200" cy="175" r="6"/><circle cx="160" cy="205" r="6"/><circle cx="240" cy="205" r="6"/></g></svg>
+<div class="txt"><h3>Soursop seedlings</h3><p>For those planning to add a tropical fruit tree to their growing space.</p><a class="more" href="https://wa.me/2348069656403?text=Hello%2C%20I%27m%20interested%20in%20soursop%20seedlings.%20Please%20share%20availability%20and%20price.">Enquire about soursop seedlings</a></div></article>
+
+<article class="card"><svg class="pic" viewBox="0 0 400 300" role="img" aria-label="Alligator pepper pod"><rect width="400" height="300" fill="#d7f04a"/><path d="M200 270V150" stroke="#123b2b" stroke-width="12"/><path d="M200 175 C130 165 100 110 118 62 C175 70 210 115 200 175Z" fill="#4d9b43" stroke="#123b2b" stroke-width="7"/><path d="M200 150 C265 140 300 95 285 50 C232 58 195 100 200 150Z" fill="#7dbb42" stroke="#123b2b" stroke-width="7"/><ellipse cx="200" cy="125" rx="26" ry="40" fill="#e64b2e" stroke="#123b2b" stroke-width="7"/></svg>
+<div class="txt"><span class="new">New in the line-up</span><h3>Alligator pepper seedlings</h3><p>A distinctive spice plant for growers who want something different in the garden or on the farm.</p><a class="more" href="https://wa.me/2348069656403?text=Hello%2C%20I%27m%20interested%20in%20alligator%20pepper%20seedlings.%20Please%20share%20availability%20and%20price.">Enquire about alligator pepper seedlings</a></div></article>
+
+<article class="card"><svg class="pic" viewBox="0 0 400 300" role="img" aria-label="Cocoa pod"><rect width="400" height="300" fill="#f4c928"/><path d="M200 40 C280 60 320 140 290 215 C265 265 215 275 200 275 C185 275 135 265 110 215 C80 140 120 60 200 40Z" fill="#d9772b" stroke="#123b2b" stroke-width="9"/><path d="M200 48V268 M160 62C140 130 145 210 165 262 M240 62C260 130 255 210 235 262" stroke="#123b2b" stroke-width="6" fill="none"/></svg>
+<div class="txt"><h3>Cocoa seedlings</h3><p>For growers planning a long-term tree crop and a place in the cocoa trade.</p><a class="more" href="https://wa.me/2348069656403?text=Hello%2C%20I%27m%20interested%20in%20cocoa%20seedlings.%20Please%20share%20availability%20and%20price.">Enquire about cocoa seedlings</a></div></article>
+
+<article class="card"><svg class="pic" viewBox="0 0 400 300" role="img" aria-label="Bitter kola nuts"><rect width="400" height="300" fill="#d7f04a"/><path d="M200 60V120" stroke="#123b2b" stroke-width="12"/><ellipse cx="150" cy="185" rx="62" ry="80" transform="rotate(-20 150 185)" fill="#c8782e" stroke="#123b2b" stroke-width="9"/><ellipse cx="255" cy="185" rx="62" ry="80" transform="rotate(20 255 185)" fill="#e0a040" stroke="#123b2b" stroke-width="9"/><path d="M135 130 Q160 190 140 250 M270 130 Q245 190 265 250" stroke="#123b2b" stroke-width="6" fill="none"/></svg>
+<div class="txt"><h3>Bitter Kola seedlings</h3><p>A well-loved tree for growers who want a traditional crop with lasting value.</p><a class="more" href="https://wa.me/2348069656403?text=Hello%2C%20I%27m%20interested%20in%20bitter%20kola%20seedlings.%20Please%20share%20availability%20and%20price.">Enquire about bitter kola seedlings</a></div></article>
+
+<article class="card"><svg class="pic" viewBox="0 0 400 300" role="img" aria-label="Bush mango"><rect width="400" height="300" fill="#f4c928"/><path d="M215 70 Q235 35 265 40 Q250 75 215 80Z" fill="#4d9b43" stroke="#123b2b" stroke-width="7"/><path d="M200 78 C115 70 80 150 105 215 Q150 285 235 255 C310 225 325 120 260 90 Q235 75 200 78Z" fill="#8fbf3f" stroke="#123b2b" stroke-width="9"/><path d="M150 130 Q135 175 160 215" stroke="#ffffff" stroke-width="8" fill="none" stroke-linecap="round"/></svg>
+<div class="txt"><h3>Bush mango seedlings</h3><p>For growers interested in a treasured West African tree with a place in the kitchen.</p><a class="more" href="https://wa.me/2348069656403?text=Hello%2C%20I%27m%20interested%20in%20bush%20mango%20seedlings.%20Please%20share%20availability%20and%20price.">Enquire about bush mango seedlings</a></div></article>
+
+<article class="card"><svg class="pic" viewBox="0 0 400 300" role="img" aria-label="Rambutan fruit"><rect width="400" height="300" fill="#d7f04a"/><circle cx="200" cy="160" r="85" fill="#d6322e" stroke="#123b2b" stroke-width="9"/><g stroke="#123b2b" stroke-width="7" stroke-linecap="round"><path d="M200 75V45 M140 100L120 78 M260 100L280 78 M115 160H85 M285 160H315 M140 222L120 244 M260 222L280 244 M200 245V275"/></g><path d="M200 75 Q215 45 245 50 Q235 78 200 80Z" fill="#4d9b43" stroke="#123b2b" stroke-width="6"/></svg>
+<div class="txt"><h3>Rambutan seedlings</h3><p>For those who want to add a sweet, eye-catching tropical fruit tree to their plans.</p><a class="more" href="https://wa.me/2348069656403?text=Hello%2C%20I%27m%20interested%20in%20rambutan%20seedlings.%20Please%20share%20availability%20and%20price.">Enquire about rambutan seedlings</a></div></article>
+
+</div></div></section>
+
+<section class="about" id="about"><div class="wrap two" id="approach">
+<div><h2>Growing starts with care</h2></div>
+<div>
+<p>Imeeden Farm is built around a simple part of the agricultural journey: giving growers access to seedlings that help them get started.</p>
+<p>Whether you are preparing a home garden, expanding a farm plot or planning a growing project, we invite you to speak with us about the seedlings you need.</p>
+<div class="vals" style="margin-top:28px">
+<div><b>Practical choices</b><span>Seedling options for different growing interests.</span></div>
+<div><b>Direct enquiries</b><span>Speak with the farm about quantities and availability.</span></div>
+<div><b>Clear information</b><span>Ask about current stock before making plans.</span></div>
+<div><b>Growing together</b><span>Building connections with people who grow.</span></div>
+</div></div></div></section>
+
+<section class="order"><div class="wrap two">
+<div><h2>Tell us what you plan to grow</h2><p style="margin:16px 0 28px">Share the seedling type, quantity and your intended location. We can respond with current availability and pricing, and discuss the next steps for your order.</p><a class="btn" href="https://wa.me/2348069656403?text=Hello%20Imeeden%20Farm%2C%20I%27d%20like%20to%20discuss%20a%20seedling%20order.">Start an enquiry</a></div>
+<div class="bulk" style="align-self:start"><h3>Planning a larger order?</h3><p>For farm projects, bulk quantities or a mix of seedling varieties, send us your requirements on WhatsApp so we can discuss them with you.</p></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<h2>Let's talk about what you're growing</h2>
+<p class="lead">For current seedling prices, availability and order enquiries, contact Imeeden Farm directly on WhatsApp. Include the seedling variety and quantity you have in mind.</p>
+<div class="acts" style="margin-bottom:0;align-items:center"><a class="btn" href="https://wa.me/2348069656403?text=Hello%20Imeeden%20Farm%2C%20I%27d%20like%20to%20enquire%20about%20your%20seedlings.">Message Imeeden Farm</a><span>WhatsApp: <a href="https://wa.me/2348069656403">0806 965 6403</a></span></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Imeeden Farm. Growing begins here.</span><a href="#home">Back to top</a></div></footer>
+</body>
+</html>
